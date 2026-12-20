@@ -1,0 +1,6 @@
+{
+  "name": "GroupSave",
+  "description": "Save Together. Achieve Together. A collaborative Kenyan group savings platform with equal contributions, M-Pesa Daraja integration, immutable financial ledgers, and group governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
